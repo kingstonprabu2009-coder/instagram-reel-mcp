@@ -16,7 +16,6 @@ ENV REEL_HOST=0.0.0.0 \
     REEL_PORT=8000 \
     REEL_DATA_DIR=/data \
     HF_HOME=/data/models
-VOLUME /data
 EXPOSE 8000
 USER app
 
