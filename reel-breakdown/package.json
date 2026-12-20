@@ -41,7 +41,7 @@
   },
   "overrides": {
     "@mcp-use/cli": {
-      "vite": "8.2.2"
+      "vite": "8.4.4"
     }
   }
 }
